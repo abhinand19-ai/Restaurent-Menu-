@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LeadGen — Fine Dining Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">&#9784; <span>LeadGen</span></div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-glyph">&#9784;</span>
+        <span class="logo-text">LeadGen</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#chef" class="nav-link">Chefs</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#booking" class="btn-reserve">Reserve a Table</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#chef">Chefs</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#booking" class="mobile-reserve">Reserve a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image:url('images/hero-bg.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('images/agency-work-06.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('images/agency-work-08.jpg')"></div>
+    </div>
+    <div class="hero-vignette"></div>
+    <div class="hero-content">
+      <div class="hero-label reveal-up" style="--d:0.2s">— Fine Dining Experience —</div>
+      <h1 class="hero-title reveal-up" style="--d:0.4s">
+        <span class="hero-title-line">Delicious</span>
+        <span class="hero-title-line italic">Breakfast</span>
+      </h1>
+      <p class="hero-sub reveal-up" style="--d:0.6s">Experience the finest culinary art crafted with passion<br>and the freshest ingredients from around the world.</p>
+      <div class="hero-actions reveal-up" style="--d:0.8s">
+        <a href="#menu" class="btn-hero-primary">Discover Menu</a>
+        <a href="#booking" class="btn-hero-ghost">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-slider-nav">
+      <button class="slider-prev" id="sliderPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots">
+        <span class="s-dot active"></span>
+        <span class="s-dot"></span>
+        <span class="s-dot"></span>
+      </div>
+      <button class="slider-next" id="sliderNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>Breakfast &nbsp;·&nbsp; Lunch &nbsp;·&nbsp; Dinner &nbsp;·&nbsp; Drinks &nbsp;·&nbsp; Fine Dining &nbsp;·&nbsp; Private Events &nbsp;·&nbsp; Catering &nbsp;·&nbsp;</span>
+      <span>Breakfast &nbsp;·&nbsp; Lunch &nbsp;·&nbsp; Dinner &nbsp;·&nbsp; Drinks &nbsp;·&nbsp; Fine Dining &nbsp;·&nbsp; Private Events &nbsp;·&nbsp; Catering &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-media" data-reveal="left">
+        <div class="media-stack">
+          <div class="media-img media-main">
+            <img src="images/agency-content-img01.jpg" alt="Signature dish"/>
+          </div>
+          <div class="media-img media-accent">
+            <img src="images/agency-content-img02.jpg" alt="Bowl presentation"/>
+          </div>
+          <div class="media-img media-small">
+            <img src="images/agency-content-img03.jpg" alt="Artisan bread"/>
+          </div>
+          <div class="media-badge">
+            <span class="badge-num">18</span>
+            <span class="badge-label">Years of<br>Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text" data-reveal="right">
+        <div class="eyebrow-wrap">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">Our Story</span>
+        </div>
+        <h2 class="display-heading">The best food in town at one of the best locations!</h2>
+        <p class="lead-para">Lorem Ipsum is simply dummy text of the printing and typesetting industry. It has survived not only five centuries of passionate culinary tradition.</p>
+        <p>Lorem Ipsum has been the industry's standard dummy text ever since the when an unknown printer took a galley of type scrambled it to make a type specimen book. Lorem Ipsum has been the industry's standard dummy text ever since the when an unknown printer took a galley of type scrambled.</p>
+        <div class="about-stats">
+          <div class="mini-stat">
+            <strong>2,400+</strong>
+            <span>Happy Guests</span>
+          </div>
+          <div class="mini-stat">
+            <strong>120+</strong>
+            <span>Menu Items</span>
+          </div>
+          <div class="mini-stat">
+            <strong>32</strong>
+            <span>Expert Chefs</span>
+          </div>
+        </div>
+        <a href="#menu" class="btn-dark">Explore Menu <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="section-header center" data-reveal="up">
+        <div class="eyebrow-wrap center">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">What We Offer</span>
+          <div class="eyebrow-line"></div>
+        </div>
+        <h2 class="display-heading">Our Services</h2>
+        <p class="section-desc">From intimate breakfasts to lavish dinner experiences, we craft every moment with intention and artistry.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card" data-reveal="up" style="--d:0s">
+          <div class="svc-icon-wrap"><i class="fas fa-concierge-bell"></i></div>
+          <h4>Breakfast</h4>
+          <p>Start your day with our thoughtfully curated morning selection, from artisan pastries to eggs Benedict.</p>
+          <div class="svc-line"></div>
+        </div>
+        <div class="svc-card" data-reveal="up" style="--d:0.1s">
+          <div class="svc-icon-wrap"><i class="fas fa-bowl-rice"></i></div>
+          <h4>Lunch</h4>
+          <p>Midday meals crafted with seasonal produce, bold flavours, and the care of our passionate kitchen team.</p>
+          <div class="svc-line"></div>
+        </div>
+        <div class="svc-card" data-reveal="up" style="--d:0.2s">
+          <div class="svc-icon-wrap"><i class="fas fa-utensils"></i></div>
+          <h4>Dinner</h4>
+          <p>An evening of exceptional cuisine, ambient atmosphere, and service that makes every guest feel special.</p>
+          <div class="svc-line"></div>
+        </div>
+        <div class="svc-card" data-reveal="up" style="--d:0.3s">
+          <div class="svc-icon-wrap"><i class="fas fa-wine-glass-alt"></i></div>
+          <h4>Drinks</h4>
+          <p>Curated cocktails, fine wines, and hand-crafted beverages that complement every meal perfectly.</p>
+          <div class="svc-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIALTY SPLIT ===== -->
+  <section class="specialty">
+    <div class="specialty-img" data-reveal="left">
+      <img src="images/agency-work-13.jpg" alt="Specialty dish"/>
+      <div class="specialty-img-badge">
+        <i class="fas fa-hat-chef"></i>
+      </div>
+    </div>
+    <div class="specialty-content" data-reveal="right">
+      <div class="eyebrow-wrap">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow">Specialty of the Restaurant</span>
+      </div>
+      <h2 class="display-heading">Discover Our<br><em>Tasty Meals</em></h2>
+      <p>Lorem Ipsum is simply dummy text of the typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+      <ul class="specialty-features">
+        <li><i class="fas fa-check"></i> Farm-to-table fresh ingredients</li>
+        <li><i class="fas fa-check"></i> Award-winning chef team</li>
+        <li><i class="fas fa-check"></i> Seasonal rotating menu</li>
+        <li><i class="fas fa-check"></i> Private dining available</li>
+      </ul>
+      <a href="#booking" class="btn-gold">Book a Table <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu-section section-pad" id="menu">
+    <div class="container">
+      <div class="section-header center" data-reveal="up">
+        <div class="eyebrow-wrap center">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">Our Cuisine</span>
+          <div class="eyebrow-line"></div>
+        </div>
+        <h2 class="display-heading">Main Menu</h2>
+        <p class="section-desc">A curated selection of dishes crafted with precision, passion, and the finest global ingredients.</p>
+      </div>
+      <div class="menu-tabs" id="menuTabs">
+        <button class="m-tab active" data-cat="starters"><i class="fas fa-leaf"></i> Starters</button>
+        <button class="m-tab" data-cat="meat"><i class="fas fa-drumstick-bite"></i> Meat</button>
+        <button class="m-tab" data-cat="fish"><i class="fas fa-fish"></i> Fish</button>
+        <button class="m-tab" data-cat="vegetarian"><i class="fas fa-seedling"></i> Vegetarian</button>
+        <button class="m-tab" data-cat="dessert"><i class="fas fa-ice-cream"></i> Dessert</button>
+        <button class="m-tab" data-cat="drinks"><i class="fas fa-cocktail"></i> Drinks</button>
+      </div>
+      <div class="menu-list" id="menuList">
+        <!-- Starters -->
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Green Salad</h5><p>Fresh seasonal greens, vinaigrette, toasted pine nuts</p></div><span class="m-price">$12.00</span></div>
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Appeteaser Platter</h5><p>Charcuterie, pickles, artisan bread, house condiments</p></div><span class="m-price">$23.00</span></div>
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Eggs Any Style</h5><p>Free-range eggs prepared your way, served with toast</p></div><span class="m-price">$23.00</span></div>
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Spicy Mixed Olives</h5><p>Marinated Gordal olives, chilli, herbs, citrus zest</p></div><span class="m-price">$53.00</span></div>
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Chicken Wings</h5><p>Crispy wings, house glaze, blue cheese dipping sauce</p></div><span class="m-price">$45.00</span></div>
+        <div class="m-item" data-cat="starters"><div class="m-dots"></div><div class="m-info"><h5>Wing Roulette</h5><p>Mixed spice levels from mild to fiery, served with ranch</p></div><span class="m-price">$25.00</span></div>
+        <!-- Meat -->
+        <div class="m-item" data-cat="meat" hidden><div class="m-dots"></div><div class="m-info"><h5>Grilled Ribeye</h5><p>Premium 28-day aged cut, herb butter, triple-cooked fries</p></div><span class="m-price">$65.00</span></div>
+        <div class="m-item" data-cat="meat" hidden><div class="m-dots"></div><div class="m-info"><h5>Rack of Lamb</h5><p>Herb-crusted, rosemary jus, dauphinoise potatoes</p></div><span class="m-price">$58.00</span></div>
+        <div class="m-item" data-cat="meat" hidden><div class="m-dots"></div><div class="m-info"><h5>BBQ Pork Ribs</h5><p>Slow-smoked 8 hours, house BBQ sauce, coleslaw</p></div><span class="m-price">$48.00</span></div>
+        <div class="m-item" data-cat="meat" hidden><div class="m-dots"></div><div class="m-info"><h5>Duck Confit</h5><p>Confit leg, cherry reduction, lentil cassoulet</p></div><span class="m-price">$52.00</span></div>
+        <!-- Fish -->
+        <div class="m-item" data-cat="fish" hidden><div class="m-dots"></div><div class="m-info"><h5>Crispy Whitebait</h5><p>Golden fried, tartare sauce, lemon wedge</p></div><span class="m-price">$28.00</span></div>
+        <div class="m-item" data-cat="fish" hidden><div class="m-dots"></div><div class="m-info"><h5>Grilled Sea Bass</h5><p>Whole fish, capers, cherry tomatoes, Provençal sauce</p></div><span class="m-price">$45.00</span></div>
+        <div class="m-item" data-cat="fish" hidden><div class="m-dots"></div><div class="m-info"><h5>Prawn Udon Bowl</h5><p>Tiger prawns, udon noodles, dashi broth, fresh herbs</p></div><span class="m-price">$38.00</span></div>
+        <!-- Vegetarian -->
+        <div class="m-item" data-cat="vegetarian" hidden><div class="m-dots"></div><div class="m-info"><h5>Spinach Lasagne</h5><p>Layered pasta, spinach ricotta, béchamel, Parmesan</p></div><span class="m-price">$32.00</span></div>
+        <div class="m-item" data-cat="vegetarian" hidden><div class="m-dots"></div><div class="m-info"><h5>Wild Mushroom Tart</h5><p>Puff pastry, sautéed mushrooms, crème fraîche, truffle</p></div><span class="m-price">$26.00</span></div>
+        <div class="m-item" data-cat="vegetarian" hidden><div class="m-dots"></div><div class="m-info"><h5>Pesto Ciabatta</h5><p>Basil pesto, buffalo mozzarella, sun-dried tomatoes</p></div><span class="m-price">$18.00</span></div>
+        <!-- Dessert -->
+        <div class="m-item" data-cat="dessert" hidden><div class="m-dots"></div><div class="m-info"><h5>Crème Brûlée</h5><p>Classic vanilla custard, caramelised sugar, fresh berries</p></div><span class="m-price">$14.00</span></div>
+        <div class="m-item" data-cat="dessert" hidden><div class="m-dots"></div><div class="m-info"><h5>Chocolate Fondant</h5><p>Warm dark chocolate, molten centre, vanilla bean ice cream</p></div><span class="m-price">$16.00</span></div>
+        <div class="m-item" data-cat="dessert" hidden><div class="m-dots"></div><div class="m-info"><h5>Apple Tarte Tatin</h5><p>Caramelised apple, puff pastry, Calvados cream</p></div><span class="m-price">$13.00</span></div>
+        <!-- Drinks -->
+        <div class="m-item" data-cat="drinks" hidden><div class="m-dots"></div><div class="m-info"><h5>Apple Hibiscus Tea</h5><p>House-brewed, dried hibiscus, fresh apple, honey</p></div><span class="m-price">$8.00</span></div>
+        <div class="m-item" data-cat="drinks" hidden><div class="m-dots"></div><div class="m-info"><h5>Scratch Moscow Mule</h5><p>House ginger beer, premium vodka, fresh lime, mint</p></div><span class="m-price">$12.00</span></div>
+        <div class="m-item" data-cat="drinks" hidden><div class="m-dots"></div><div class="m-info"><h5>Sommelier's Wine</h5><p>Daily curated selection from our cellar — ask your waiter</p></div><span class="m-price">$18.00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery-section" id="gallery">
+    <div class="gallery-header" data-reveal="up">
+      <div class="eyebrow-wrap center">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow">Culinary Photography</span>
+        <div class="eyebrow-line"></div>
+      </div>
+      <h2 class="display-heading center">Food Gallery</h2>
+    </div>
+    <div class="gallery-masonry">
+      <div class="g-item g-tall" data-src="images/agency-work-14.jpg">
+        <img src="images/agency-work-14.jpg" alt="Noodle bowl"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="g-item" data-src="images/agency-work-13.jpg">
+        <img src="images/agency-work-13.jpg" alt="Grilled chicken"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="g-item" data-src="images/content-50.jpg">
+        <img src="images/content-50.jpg" alt="Apples and tea"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="g-item g-wide" data-src="images/agency-work-08.jpg">
+        <img src="images/agency-work-08.jpg" alt="Wings on board"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="g-item" data-src="images/agency-work-06.jpg">
+        <img src="images/agency-work-06.jpg" alt="Grilled wings"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="g-item" data-src="images/agency-work-02.jpg">
+        <img src="images/agency-work-02.jpg" alt="Spinach lasagne"/>
+        <div class="g-hover"><span>View</span><i class="fas fa-expand-alt"></i></div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+      <button class="lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+      <div class="lb-img-wrap"><img src="" alt="" id="lbImg"/></div>
+    </div>
+  </section>
+
+  <!-- ===== CHEF ===== -->
+  <section class="chef-section section-pad" id="chef">
+    <div class="container">
+      <div class="section-header center" data-reveal="up">
+        <div class="eyebrow-wrap center">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">The Team</span>
+          <div class="eyebrow-line"></div>
+        </div>
+        <h2 class="display-heading">Meet Our Chef</h2>
+        <p class="section-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.</p>
+      </div>
+      <div class="chef-feature" data-reveal="up">
+        <div class="chef-img-col">
+          <img src="images/restaurant-chef-01.jpg" alt="Executive Chef Jeremy Dupont"/>
+          <div class="chef-tag"><i class="fas fa-star"></i> Executive Chef</div>
+        </div>
+        <div class="chef-bio-col">
+          <div class="eyebrow-wrap">
+            <div class="eyebrow-line"></div>
+            <span class="eyebrow">Jeremy Dupont</span>
+          </div>
+          <h3 class="chef-name">Crafting flavours<br><em>since 2006</em></h3>
+          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text. He has worked across Michelin-starred kitchens in Paris, Tokyo, and New York.</p>
+          <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.</p>
+          <div class="chef-awards">
+            <div class="award"><i class="fas fa-trophy"></i><div><strong>Michelin Star</strong><span>2019, 2021</span></div></div>
+            <div class="award"><i class="fas fa-medal"></i><div><strong>Chef of the Year</strong><span>London, 2022</span></div></div>
+          </div>
+          <div class="chef-sig">Jeremy Dupont</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-parallax">
+    <div class="cta-para-bg" style="background-image:url('images/agency-work-13.jpg')"></div>
+    <div class="cta-para-overlay"></div>
+    <div class="cta-para-content" data-reveal="up">
+      <div class="eyebrow-wrap center">
+        <div class="eyebrow-line light"></div>
+        <span class="eyebrow light">Experience Awaits</span>
+        <div class="eyebrow-line light"></div>
+      </div>
+      <h2>Amazing restaurant — come and<br>experience inspired cooking!</h2>
+      <a href="#booking" class="btn-gold">Book a Table <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section class="blog-section section-pad" id="blog">
+    <div class="container">
+      <div class="section-header center" data-reveal="up">
+        <div class="eyebrow-wrap center">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">Latest Updates</span>
+          <div class="eyebrow-line"></div>
+        </div>
+        <h2 class="display-heading">Our Blog</h2>
+        <p class="section-desc">Stories, recipes, and behind-the-scenes moments from our kitchen to yours.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="b-card featured" data-reveal="up" style="--d:0s">
+          <div class="b-img"><img src="images/agency-work-14.jpg" alt="Warm Hummus"/></div>
+          <div class="b-body">
+            <span class="b-tag">Recipes</span>
+            <h4>Warm Hummus with Spiced Lamb</h4>
+            <p>Lorem Ipsum has been the industry's standard dummy text ever since, when an unknown printer took a galley of type and scrambled it to make a type.</p>
+            <a href="#" class="b-link">Read Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="b-card" data-reveal="up" style="--d:0.1s">
+          <div class="b-img"><img src="images/agency-content-img02.jpg" alt="Moscow Mules"/></div>
+          <div class="b-body">
+            <span class="b-tag">Drinks</span>
+            <h4>Scratch Made Moscow Mules</h4>
+            <p>Lorem Ipsum has been the industry's standard dummy text ever since, when an unknown printer took a galley of type and scrambled it.</p>
+            <a href="#" class="b-link">Read Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="b-card" data-reveal="up" style="--d:0.2s">
+          <div class="b-img"><img src="images/agency-work-02.jpg" alt="Apple Slab Pie"/></div>
+          <div class="b-body">
+            <span class="b-tag">Desserts</span>
+            <h4>Crumb Topped Apple Slab Pie</h4>
+            <p>Lorem Ipsum has been the industry's standard dummy text ever since, when an unknown printer took a galley of type and scrambled it.</p>
+            <a href="#" class="b-link">Read Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL ===== -->
+  <section class="testimonial-section section-pad">
+    <div class="container">
+      <div class="section-header center" data-reveal="up">
+        <div class="eyebrow-wrap center">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow">Guest Reviews</span>
+          <div class="eyebrow-line"></div>
+        </div>
+        <h2 class="display-heading">What Our Guests Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="t-card" data-reveal="up" style="--d:0s">
+          <div class="t-stars">★★★★★</div>
+          <p>"An extraordinary dining experience. The ambience, the service, and above all — the food — was absolutely world-class."</p>
+          <div class="t-author"><strong>Sarah Mitchell</strong><span>Food Critic, London</span></div>
+        </div>
+        <div class="t-card t-featured" data-reveal="up" style="--d:0.1s">
+          <div class="t-quote-mark">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p>"LeadGen has redefined what dining means to me. Every visit is a journey through incredible flavours and warm hospitality."</p>
+          <div class="t-author"><strong>James Harrington</strong><span>Regular Guest</span></div>
+        </div>
+        <div class="t-card" data-reveal="up" style="--d:0.2s">
+          <div class="t-stars">★★★★★</div>
+          <p>"The tasting menu is a revelation. Chef Dupont's creativity is matched only by his precision. Truly Michelin-worthy."</p>
+          <div class="t-author"><strong>Elena Vasquez</strong><span>Travel Blogger</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT INFO ===== -->
+  <section class="contact-section section-pad" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="c-info" data-reveal="left">
+          <div class="eyebrow-wrap">
+            <div class="eyebrow-line"></div>
+            <span class="eyebrow">Find Us</span>
+          </div>
+          <h2 class="display-heading">Get In Touch</h2>
+          <div class="c-details">
+            <div class="c-item">
+              <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Address</strong><p>301 The Greenhouse, Custard Factory, London, E2 8DY.</p></div>
+            </div>
+            <div class="c-item">
+              <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
+              <div><strong>Call Us</strong><p>+44 (0) 123 456 7890<br>+44 (0) 123 456 7890</p></div>
+            </div>
+            <div class="c-item">
+              <div class="c-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><p>hello@leadgen.com<br>reservations@leadgen.com</p></div>
+            </div>
+            <div class="c-item">
+              <div class="c-icon"><i class="fas fa-clock"></i></div>
+              <div><strong>Hours</strong><p>Mon – Sat: 9AM to 11PM<br>Sunday: 8AM to 12PM</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="c-map-placeholder" data-reveal="right">
+          <img src="images/content-50.jpg" alt="Ambience" style="width:100%;height:100%;object-fit:cover;"/>
+          <div class="map-overlay">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>London, E2 8DY</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING ===== -->
+  <section class="booking-section" id="booking">
+    <div class="booking-bg" style="background-image:url('images/agency-work-06.jpg')"></div>
+    <div class="booking-overlay"></div>
+    <div class="booking-glass" data-reveal="up">
+      <div class="eyebrow-wrap center">
+        <div class="eyebrow-line light"></div>
+        <span class="eyebrow light">Reserve Your Spot</span>
+        <div class="eyebrow-line light"></div>
+      </div>
+      <h2>Book a Table</h2>
+      <p>We'd love to host you. Fill in the form below and our team will confirm your reservation within 24 hours.</p>
+      <div class="booking-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" placeholder="John Smith" id="bName" class="f-input"/>
+          </div>
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" placeholder="john@email.com" id="bEmail" class="f-input"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="+44 000 000 0000" class="f-input"/>
+          </div>
+          <div class="form-group">
+            <label>Number of Guests</label>
+            <select class="f-input">
+              <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+              <option>4 Guests</option><option>5+ Guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group full">
+          <label>Special Requests</label>
+          <textarea placeholder="Dietary requirements, special occasions, seating preferences…" class="f-textarea"></textarea>
+        </div>
+        <button class="btn-book-submit" id="bookSubmit">Confirm Reservation <i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div class="book-success" id="bookSuccess">
+        <i class="fas fa-check-circle"></i>
+        <h3>Reservation Received!</h3>
+        <p>We'll confirm your table booking shortly. Thank you!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo"><span>&#9784;</span> LeadGen</a>
+        <p>Crafting extraordinary dining experiences with passion, precision, and the finest seasonal ingredients.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#chef">Our Chefs</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h6>Services</h6>
+        <ul>
+          <li><a href="#">Breakfast</a></li>
+          <li><a href="#">Lunch</a></li>
+          <li><a href="#">Dinner</a></li>
+          <li><a href="#">Private Events</a></li>
+          <li><a href="#">Catering</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h6>Opening Hours</h6>
+        <ul class="hours-list">
+          <li><span>Mon – Fri</span><span>9AM – 11PM</span></li>
+          <li><span>Saturday</span><span>9AM – 11PM</span></li>
+          <li><span>Sunday</span><span>8AM – 12PM</span></li>
+        </ul>
+        <a href="#booking" class="footer-reserve">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Legal</a>
+      </div>
+      <p>&copy; 2025 LeadGen is proudly powered by ThemeZaa.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
